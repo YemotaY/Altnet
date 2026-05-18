@@ -1,0 +1,14 @@
+# Build artifacts
+*.o
+*.a
+*.elf
+*.bin
+*.hex
+build/
+.pio/
+__pycache__/
+
+# Editor
+.vscode/
+.idea/
+*.swp
